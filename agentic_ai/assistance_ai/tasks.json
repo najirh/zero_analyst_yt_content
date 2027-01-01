@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "task": "Prepare my Power BI dashboard",
+        "priority": "Low",
+        "status": "Completed"
+    },
+    {
+        "id": 2,
+        "task": "Build AI Agent for my website",
+        "priority": "High",
+        "status": "Completed"
+    },
+    {
+        "id": 3,
+        "task": "validate task_ai model",
+        "priority": "Low",
+        "status": "Pending"
+    }
+]
